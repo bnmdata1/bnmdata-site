@@ -91,7 +91,7 @@ section.dark .section-head p { color: #b9c7da; }
 section.dark .kicker { color: var(--cyan); }
 
 /* ---------- Pillars ---------- */
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
 .pillar { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
 .pillar:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(10,22,40,.1); }
 .pillar .art { height: 160px; background: var(--navy); position: relative; overflow: hidden; }
