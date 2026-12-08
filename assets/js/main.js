@@ -29,7 +29,34 @@ document.addEventListener('DOMContentLoaded', function () {
   initArticleTOC();
   initLayeredDemo();
   initSmartContactForm();
+  initContactPrefill();
 });
+
+// Pre-fill the contact form from ?topic=... when the user arrives from the
+// "What's getting in the way today?" diagnostic on the home page.
+function initContactPrefill() {
+  var form = document.querySelector('.form[action*="formsubmit"]');
+  if (!form) return;
+  var params = new URLSearchParams(window.location.search);
+  var topic = params.get('topic');
+  if (!topic) return;
+  var MAP = {
+    'analytics-bi':        { name: 'Business Intelligence',         msg: "Our reports show different totals depending on who you ask. We'd like help building a trusted single source of truth." },
+    'dataops':             { name: 'DataOps & Automation',          msg: "Our team spends too much time on manual exports and spreadsheet prep. We'd like to automate it and get those hours back." },
+    'ai-integration':      { name: 'AI Integration',                msg: "We're exploring where AI could genuinely help in our business. Looking for a grounded conversation about options and guardrails." },
+    'sql-server-to-azure': { name: 'Legacy Modernization',          msg: "Our data platform is aging. We want to modernize it carefully, in stages, without disrupting the business." }
+  };
+  var t = MAP[topic];
+  if (!t) return;
+  var select = form.querySelector('select[name="service"]');
+  if (select) {
+    for (var i = 0; i < select.options.length; i++) {
+      if (select.options[i].textContent.trim() === t.name) { select.selectedIndex = i; break; }
+    }
+  }
+  var textarea = form.querySelector('textarea[name="message"]');
+  if (textarea && !textarea.value) textarea.value = t.msg;
+}
 
 // Scroll-reveal: fade/slide each major block into view as it enters the viewport.
 // Groups of siblings (feature tiles, pillar cards, industries, post cards, steps)
