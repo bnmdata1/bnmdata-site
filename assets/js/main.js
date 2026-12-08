@@ -24,7 +24,46 @@ document.addEventListener('DOMContentLoaded', function () {
   if (yr) yr.textContent = new Date().getFullYear();
 
   initHeroPipeline();
+  initScrollReveal();
 });
+
+// Scroll-reveal: fade/slide each major block into view as it enters the viewport.
+// Groups of siblings (feature tiles, pillar cards, industries, post cards, steps)
+// are staggered by their position in the group.
+function initScrollReveal() {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+
+  // Blocks to reveal. Avoid anything inside .hero (already visible on load).
+  var selector = '.section-head, .feature, .pillar, .industry, .post-card, .step, .cta-banner, .side-box, .form, .article.prose';
+  var targets = Array.prototype.filter.call(
+    document.querySelectorAll(selector),
+    function (el) { return !el.closest('.hero'); }
+  );
+  if (!targets.length) return;
+
+  // Stagger siblings within the same group.
+  targets.forEach(function (el) {
+    el.classList.add('reveal');
+    var siblings = Array.prototype.filter.call(
+      el.parentElement.children,
+      function (s) { return s.classList.contains('reveal'); }
+    );
+    var idx = siblings.indexOf(el);
+    if (idx > 0) el.style.transitionDelay = Math.min(idx, 5) * 80 + 'ms';
+  });
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+  targets.forEach(function (el) { io.observe(el); });
+}
 
 // Animated data-pipeline hero: a subtle SVG visualization behind the home hero
 // that shows packets flowing Sources -> Integration -> Platform -> Analytics.
