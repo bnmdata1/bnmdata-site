@@ -25,6 +25,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   initHeroPipeline();
   initScrollReveal();
+  initReadingProgress();
+  initArticleTOC();
+  initLayeredDemo();
+  initSmartContactForm();
 });
 
 // Scroll-reveal: fade/slide each major block into view as it enters the viewport.
@@ -63,6 +67,164 @@ function initScrollReveal() {
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
 
   targets.forEach(function (el) { io.observe(el); });
+}
+
+// Thin progress bar at the top of the viewport that fills as the article is read.
+function initReadingProgress() {
+  var article = document.querySelector('.article.prose');
+  if (!article) return;
+  var bar = document.createElement('div');
+  bar.className = 'reading-progress';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  function update() {
+    var rect = article.getBoundingClientRect();
+    var total = article.offsetHeight - window.innerHeight + 80;
+    if (total <= 0) { bar.style.width = '100%'; return; }
+    var scrolled = -rect.top + 80;
+    var pct = Math.max(0, Math.min(1, scrolled / total));
+    bar.style.width = (pct * 100) + '%';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+}
+
+// Floating table of contents for article pages (desktop only, 2+ headings).
+function initArticleTOC() {
+  var article = document.querySelector('.article.prose');
+  if (!article) return;
+  var headings = article.querySelectorAll('h3');
+  if (headings.length < 2) return;
+  if (window.matchMedia && window.matchMedia('(max-width: 1240px)').matches) return;
+
+  function slug(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48); }
+  headings.forEach(function (h, i) { if (!h.id) h.id = 'sec-' + i + '-' + slug(h.textContent.trim()); });
+
+  var toc = document.createElement('nav');
+  toc.className = 'article-toc';
+  toc.setAttribute('aria-label', 'On this page');
+  var html = ['<div class="toc-label">On this page</div><ul>'];
+  headings.forEach(function (h) {
+    html.push('<li><a href="#' + h.id + '" data-target="' + h.id + '">' + h.textContent + '</a></li>');
+  });
+  html.push('</ul>');
+  toc.innerHTML = html.join('');
+  document.body.appendChild(toc);
+
+  var links = toc.querySelectorAll('a');
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('data-target')] = a; });
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        links.forEach(function (a) { a.classList.remove('active'); });
+        var a = byId[e.target.id];
+        if (a) a.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-12% 0px -60% 0px' });
+  headings.forEach(function (h) { io.observe(h); });
+}
+
+// Clickable raw/refined/business-ready tabs on the layered-data demo.
+function initLayeredDemo() {
+  var demo = document.getElementById('layered-demo');
+  if (!demo) return;
+  var tabs = demo.querySelectorAll('.layered-tabs button');
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var stage = btn.getAttribute('data-stage');
+      tabs.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      demo.setAttribute('data-stage', stage);
+      demo.querySelectorAll('[data-table]').forEach(function (t) { t.hidden = t.getAttribute('data-table') !== stage; });
+      demo.querySelectorAll('[data-note]').forEach(function (n) { n.hidden = n.getAttribute('data-note') !== stage; });
+    });
+  });
+}
+
+// Contact form: live validation, AJAX submit to FormSubmit, success state.
+function initSmartContactForm() {
+  var form = document.querySelector('.form[action*="formsubmit.co"]');
+  if (!form) return;
+  var action = form.getAttribute('action');
+  // Upgrade to FormSubmit's AJAX endpoint.
+  var ajaxAction = action.replace('://formsubmit.co/', '://formsubmit.co/ajax/');
+
+  function showFieldError(input, msg) {
+    var err = input.parentElement.querySelector('.field-error');
+    if (!err) {
+      err = document.createElement('span');
+      err.className = 'field-error';
+      input.parentElement.appendChild(err);
+    }
+    err.textContent = msg;
+    input.classList.add('invalid');
+  }
+  function clearFieldError(input) {
+    var err = input.parentElement.querySelector('.field-error');
+    if (err) err.textContent = '';
+    input.classList.remove('invalid');
+  }
+  function validateField(input) {
+    var v = (input.value || '').trim();
+    if (input.required && !v) { showFieldError(input, 'This field is required.'); return false; }
+    if (input.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      showFieldError(input, 'Please enter a complete email address.'); return false;
+    }
+    clearFieldError(input);
+    return true;
+  }
+  form.querySelectorAll('input, textarea, select').forEach(function (el) {
+    if (el.type === 'hidden') return;
+    el.addEventListener('blur', function () { validateField(el); });
+    el.addEventListener('input', function () { if (el.classList.contains('invalid')) validateField(el); });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ok = true;
+    form.querySelectorAll('input, textarea, select').forEach(function (el) {
+      if (el.type === 'hidden') return;
+      if (!validateField(el)) ok = false;
+    });
+    if (!ok) return;
+
+    var btn = form.querySelector('button[type="submit"]');
+    var originalText = btn.textContent;
+    btn.disabled = true;
+    btn.classList.add('loading');
+    btn.textContent = 'Sending…';
+
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+
+    fetch(ajaxAction, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, json: j }; }); })
+      .then(function (res) {
+        if (!res.ok || (res.json && res.json.success === 'false')) throw new Error('send-failed');
+        var success = document.createElement('div');
+        success.className = 'form-success';
+        success.innerHTML = '<div class="check">✓</div><h3>Thanks — message received.</h3><p>We\'ll reply within one business day. In the meantime, you can <a href="../insights/index.html">browse insights</a> or <a href="../index.html">head back to the home page</a>.</p>';
+        form.parentElement.replaceChild(success, form);
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.classList.remove('loading');
+        btn.textContent = originalText;
+        var warn = form.querySelector('.form-warning');
+        if (!warn) {
+          warn = document.createElement('p');
+          warn.className = 'form-warning';
+          form.insertBefore(warn, btn);
+        }
+        warn.textContent = 'Something went wrong sending the message. Please try again, or email us directly.';
+      });
+  });
 }
 
 // Animated data-pipeline hero: a subtle SVG visualization behind the home hero

@@ -44,6 +44,41 @@
 <li><strong>Reuse:</strong> clean data in the middle layer serves many business-ready tables and teams.</li>
 </ul>
 <p>With the right platform underneath, each layer also keeps a history of changes, so you can see what a table looked like last week — or roll back a bad load.</p>
+<h3>See it in action</h3>
+<p>The same four orders, viewed at each layer. Switch between them to see what changes.</p>
+<div id="layered-demo" class="layered-demo" data-stage="raw">
+  <div class="layered-tabs" role="tablist">
+    <button type="button" role="tab" data-stage="raw" class="active">Raw</button>
+    <button type="button" role="tab" data-stage="refined">Refined</button>
+    <button type="button" role="tab" data-stage="business">Business-ready</button>
+  </div>
+  <p class="layered-note" data-note="raw">Raw data as it arrived — inconsistent formats, duplicates, mixed types.</p>
+  <p class="layered-note" data-note="refined" hidden>Cleaned and connected — one customer identity, uniform dates and amounts.</p>
+  <p class="layered-note" data-note="business" hidden>Business-ready — aggregated for reports and dashboards.</p>
+  <div class="layered-table" data-table="raw">
+    <table><thead><tr><th>order_id</th><th>ts_str</th><th>cust_raw</th><th>amt</th></tr></thead><tbody>
+    <tr><td>10045</td><td>'2026-10-03 09:12'</td><td>'J. Smith  '</td><td>'19.99'</td></tr>
+    <tr><td>10046</td><td>'Oct 3, 2026'</td><td>'j smith'</td><td>'$14.50'</td></tr>
+    <tr><td>10047</td><td>NULL</td><td>'John Smith'</td><td>'27'</td></tr>
+    <tr><td>10048</td><td>'2026-10-04'</td><td>'Smith, John'</td><td>'31.5'</td></tr>
+    </tbody></table>
+  </div>
+  <div class="layered-table" data-table="refined" hidden>
+    <table><thead><tr><th>order_id</th><th>ordered_at</th><th>customer_id</th><th>customer_name</th><th>amount_usd</th></tr></thead><tbody>
+    <tr><td>10045</td><td>2026-10-03 09:12:00</td><td>C-0471</td><td>John Smith</td><td>19.99</td></tr>
+    <tr><td>10046</td><td>2026-10-03 00:00:00</td><td>C-0471</td><td>John Smith</td><td>14.50</td></tr>
+    <tr><td>10047</td><td>2026-10-03 00:00:00</td><td>C-0471</td><td>John Smith</td><td>27.00</td></tr>
+    <tr><td>10048</td><td>2026-10-04 00:00:00</td><td>C-0471</td><td>John Smith</td><td>31.50</td></tr>
+    </tbody></table>
+  </div>
+  <div class="layered-table" data-table="business" hidden>
+    <table><thead><tr><th>customer_id</th><th>customer_name</th><th>orders_30d</th><th>revenue_30d</th></tr></thead><tbody>
+    <tr><td>C-0471</td><td>John Smith</td><td>4</td><td>$92.99</td></tr>
+    <tr><td>C-0582</td><td>Lisa Nguyen</td><td>2</td><td>$48.20</td></tr>
+    <tr><td>C-0603</td><td>Taro Tanaka</td><td>6</td><td>$180.00</td></tr>
+    </tbody></table>
+  </div>
+</div>
 </article></div></section><section><div class="wrap"><div class="cta-banner">
   <div><h2>Ready to make your data work for you?</h2><p>Start with a conversation. We'll listen first, then share honest, practical guidance.</p></div>
   <a href="../contact.html" class="btn btn-light">Get Started</a>
