@@ -36,7 +36,7 @@ img { max-width: 100%; display: block; }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(10,22,40,.97); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,.08); }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 22px; }
-.brand img { height: 38px; width: auto; }
+.brand img { height: 38px; width: auto; filter: brightness(0) invert(1); }
 .menu { display: flex; align-items: center; gap: 6px; list-style: none; }
 .menu > li { position: relative; }
 .menu > li > a, .menu > li > button { display: flex; align-items: center; gap: 6px; color: #c9d5e6; font: 500 15px "Inter", sans-serif; padding: 10px 14px; border-radius: 6px; background: none; border: 0; cursor: pointer; }
