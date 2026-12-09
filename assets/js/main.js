@@ -31,7 +31,58 @@ document.addEventListener('DOMContentLoaded', function () {
   initSmartContactForm();
   initContactPrefill();
   initNotesFilter();
+  initLiveFeeds();
 });
+
+// Live RSS widgets — any element with [data-feed-url] renders its N latest items.
+// The remote feed must allow cross-origin reads (Access-Control-Allow-Origin).
+function initLiveFeeds() {
+  var widgets = document.querySelectorAll('[data-feed-url]');
+  if (!widgets.length) return;
+  widgets.forEach(function (w) {
+    var url = w.getAttribute('data-feed-url');
+    var limit = parseInt(w.getAttribute('data-feed-limit') || '5', 10);
+    var list = w.querySelector('.live-feed-list');
+    if (!list || !url) return;
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      })
+      .then(function (xml) {
+        var doc = new DOMParser().parseFromString(xml, 'application/xml');
+        if (doc.querySelector('parsererror')) throw new Error('parse error');
+        var items = Array.prototype.slice.call(doc.querySelectorAll('item')).slice(0, limit);
+        if (!items.length) throw new Error('no items');
+        list.innerHTML = '';
+        items.forEach(function (it) {
+          var title = (it.querySelector('title') || {}).textContent || '';
+          var link = (it.querySelector('link') || {}).textContent || '';
+          var date = (it.querySelector('pubDate') || {}).textContent || '';
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = link;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = title.trim();
+          li.appendChild(a);
+          if (date) {
+            var d = new Date(date);
+            if (!isNaN(d)) {
+              var span = document.createElement('span');
+              span.className = 'live-date';
+              span.textContent = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+              li.appendChild(span);
+            }
+          }
+          list.appendChild(li);
+        });
+      })
+      .catch(function () {
+        list.innerHTML = '<li class="live-feed-error">Latest posts unavailable right now.</li>';
+      });
+  });
+}
 
 // Field Notes index: filter cards by tool when a pill is clicked.
 function initNotesFilter() {
