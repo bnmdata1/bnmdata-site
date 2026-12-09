@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:15:58.384695+00:00",
+  "updated": "2026-12-09T19:23:30.314518+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -127,11 +127,34 @@
     },
     "snowflake": {
       "label": "Snowflake",
-      "site_url": "https://www.snowflake.com/en/blog/",
-      "items": []
+      "site_url": "https://medium.com/snowflake",
+      "items": [
+        {
+          "title": "Governed Metrics for AI Agents on Snowflake",
+          "link": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
+          "date": "2026-12-09T18:01:04+00:00"
+        },
+        {
+          "title": "One Semantic View, Three Front Doors: Trusted Conversational Analytics on Snowflake",
+          "link": "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0?source=rss----34b6daafc07---4",
+          "date": "2026-12-09T15:01:04+00:00"
+        },
+        {
+          "title": "Snowflake Cortex Search: How It Works, and How to Run It Without Overspending",
+          "link": "https://medium.com/snowflake/snowflake-cortex-search-how-it-works-and-how-to-run-it-without-overspending-4d7e1c24b2c0?source=rss----34b6daafc07---4",
+          "date": "2026-12-08T18:01:03+00:00"
+        },
+        {
+          "title": "Three SELECTs and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It",
+          "link": "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4",
+          "date": "2026-12-08T15:01:04+00:00"
+        },
+        {
+          "title": "Using Snowflake Semantic Views as a Semantic Layer for Power BI",
+          "link": "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4",
+          "date": "2026-12-07T17:05:30+00:00"
+        }
+      ]
     }
-  },
-  "errors": {
-    "snowflake": "HTTPError: HTTP Error 403: Forbidden (kept previous items)"
   }
 }
