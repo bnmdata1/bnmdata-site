@@ -1,6 +1,5 @@
 {
-  "updated": "2026-12-09T19:00:00+00:00",
-  "bootstrap": true,
+  "updated": "2026-12-09T19:15:58.384695+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -20,28 +19,119 @@
           "title": "How to read Unity Catalog Iceberg tables on GCP",
           "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
           "date": "2026-12-04T18:10:00+00:00"
+        },
+        {
+          "title": "Build end-to-end ML workflows with Genie Code",
+          "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+          "date": "2026-12-03T19:20:07+00:00"
+        },
+        {
+          "title": "Efficient column updates: add and update columns 10x faster",
+          "link": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+          "date": "2026-12-03T14:54:50+00:00"
         }
       ]
     },
     "fabric": {
       "label": "Microsoft Fabric",
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
-      "items": []
+      "items": [
+        {
+          "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
+          "date": "2026-12-09T18:01:08+00:00"
+        },
+        {
+          "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
+          "date": "2026-12-08T18:00:00+00:00"
+        },
+        {
+          "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+          "date": "2026-12-08T17:00:00+00:00"
+        },
+        {
+          "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
+          "date": "2026-12-07T22:00:00+00:00"
+        },
+        {
+          "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+          "date": "2026-12-03T18:00:00+00:00"
+        }
+      ]
     },
     "azure": {
       "label": "Azure Blog",
       "site_url": "https://azure.microsoft.com/en-us/blog/",
-      "items": []
+      "items": [
+        {
+          "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+          "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+          "date": "2026-12-02T17:00:00+00:00"
+        },
+        {
+          "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+          "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+          "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+          "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+          "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+          "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+          "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "date": "2026-11-17T18:20:00+00:00"
+        }
+      ]
     },
     "powerbi": {
       "label": "Power BI",
       "site_url": "https://powerbi.microsoft.com/en-us/blog/",
-      "items": []
+      "items": [
+        {
+          "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+          "date": "2026-12-07T17:00:00+00:00"
+        },
+        {
+          "title": "Paginated reports in Power BI support outbound access protection (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Paginated-reports-in-Power-BI-support-outbound-access-protection/ba-p/5435045",
+          "date": "2026-11-24T18:00:00+00:00"
+        },
+        {
+          "title": "Workspace outbound access protection for Power BI semantic models and interactive reports (Generally Available)",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Workspace-outbound-access-protection-for-Power-BI-semantic/ba-p/5435053",
+          "date": "2026-11-24T17:00:00+00:00"
+        },
+        {
+          "title": "Power BI November 2026 Feature Summary",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
+          "date": "2026-11-23T20:38:13+00:00"
+        },
+        {
+          "title": "Power BI at Ignite: Building on the momentum",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
+          "date": "2026-11-17T18:30:00+00:00"
+        }
+      ]
     },
     "snowflake": {
       "label": "Snowflake",
       "site_url": "https://www.snowflake.com/en/blog/",
       "items": []
     }
+  },
+  "errors": {
+    "snowflake": "HTTPError: HTTP Error 403: Forbidden (kept previous items)"
   }
 }
