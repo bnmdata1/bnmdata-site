@@ -1,0 +1,37 @@
+name: Update external blog feeds
+
+# Runs hourly, and also on any push that isn't just a feeds.json update,
+# and on manual trigger from the Actions tab.
+on:
+  schedule:
+    - cron: "15 * * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/data/feeds.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch feeds
+        run: python scripts/fetch_feeds.py
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/feeds.json
+          if git diff --staged --quiet; then
+            echo "No feed changes to commit."
+          else
+            git commit -m "chore(feeds): refresh external blog feeds"
+            git push
+          fi

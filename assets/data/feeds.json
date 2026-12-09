@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-09T19:00:00+00:00",
+  "bootstrap": true,
+  "feeds": {
+    "databricks": {
+      "label": "Databricks Engineering",
+      "site_url": "https://www.databricks.com/blog/category/engineering",
+      "items": [
+        {
+          "title": "Spark is now the best engine for batch and real-time processing",
+          "link": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+          "date": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "title": "Fair and adaptive admission control for multi-tenant systems",
+          "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+          "date": "2026-12-04T21:20:00+00:00"
+        },
+        {
+          "title": "How to read Unity Catalog Iceberg tables on GCP",
+          "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+          "date": "2026-12-04T18:10:00+00:00"
+        }
+      ]
+    },
+    "fabric": {
+      "label": "Microsoft Fabric",
+      "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
+      "items": []
+    },
+    "azure": {
+      "label": "Azure Blog",
+      "site_url": "https://azure.microsoft.com/en-us/blog/",
+      "items": []
+    },
+    "powerbi": {
+      "label": "Power BI",
+      "site_url": "https://powerbi.microsoft.com/en-us/blog/",
+      "items": []
+    },
+    "snowflake": {
+      "label": "Snowflake",
+      "site_url": "https://www.snowflake.com/en/blog/",
+      "items": []
+    }
+  }
+}

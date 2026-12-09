@@ -34,40 +34,45 @@ document.addEventListener('DOMContentLoaded', function () {
   initLiveFeeds();
 });
 
-// Live RSS widgets — any element with [data-feed-url] renders its N latest items.
-// The remote feed must allow cross-origin reads (Access-Control-Allow-Origin).
+// Live feed widgets — any element with [data-feed-data] loads a local JSON file
+// (produced by scripts/fetch_feeds.py on a GitHub Actions schedule) and renders
+// the currently selected tab's items.
 function initLiveFeeds() {
-  var widgets = document.querySelectorAll('[data-feed-url]');
+  var widgets = document.querySelectorAll('[data-feed-data]');
   if (!widgets.length) return;
   widgets.forEach(function (w) {
-    var url = w.getAttribute('data-feed-url');
+    var src = w.getAttribute('data-feed-data');
     var limit = parseInt(w.getAttribute('data-feed-limit') || '5', 10);
     var list = w.querySelector('.live-feed-list');
-    if (!list || !url) return;
-    fetch(url, { cache: 'no-store' })
-      .then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.text();
-      })
-      .then(function (xml) {
-        var doc = new DOMParser().parseFromString(xml, 'application/xml');
-        if (doc.querySelector('parsererror')) throw new Error('parse error');
-        var items = Array.prototype.slice.call(doc.querySelectorAll('item')).slice(0, limit);
-        if (!items.length) throw new Error('no items');
-        list.innerHTML = '';
+    var tabs = w.querySelector('.live-feed-tabs');
+    var sourceLine = w.querySelector('.live-feed-source');
+    if (!list || !src) return;
+
+    function renderError() {
+      list.innerHTML = '<li class="live-feed-error">Latest posts unavailable right now.</li>';
+    }
+
+    function renderTab(data, key) {
+      var feed = data.feeds && data.feeds[key];
+      if (!feed) { renderError(); return; }
+      var items = (feed.items || []).slice(0, limit);
+      list.innerHTML = '';
+      if (!items.length) {
+        var empty = document.createElement('li');
+        empty.className = 'live-feed-error';
+        empty.textContent = 'No posts cached yet — refresh in a few minutes.';
+        list.appendChild(empty);
+      } else {
         items.forEach(function (it) {
-          var title = (it.querySelector('title') || {}).textContent || '';
-          var link = (it.querySelector('link') || {}).textContent || '';
-          var date = (it.querySelector('pubDate') || {}).textContent || '';
           var li = document.createElement('li');
           var a = document.createElement('a');
-          a.href = link;
+          a.href = it.link || '#';
           a.target = '_blank';
           a.rel = 'noopener';
-          a.textContent = title.trim();
+          a.textContent = (it.title || '').trim();
           li.appendChild(a);
-          if (date) {
-            var d = new Date(date);
+          if (it.date) {
+            var d = new Date(it.date);
             if (!isNaN(d)) {
               var span = document.createElement('span');
               span.className = 'live-date';
@@ -77,10 +82,33 @@ function initLiveFeeds() {
           }
           list.appendChild(li);
         });
+      }
+      if (sourceLine && feed.site_url) {
+        sourceLine.innerHTML = 'Live from <a href="' + feed.site_url + '" target="_blank" rel="noopener">' +
+                               (feed.label || key) + '</a>. Links open on their site.';
+      }
+    }
+
+    fetch(src, { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
       })
-      .catch(function () {
-        list.innerHTML = '<li class="live-feed-error">Latest posts unavailable right now.</li>';
-      });
+      .then(function (data) {
+        var defaultKey = tabs ? (tabs.querySelector('button.active') || tabs.querySelector('button')).getAttribute('data-tab') : null;
+        if (!defaultKey) { renderError(); return; }
+        renderTab(data, defaultKey);
+        if (tabs) {
+          tabs.addEventListener('click', function (e) {
+            var btn = e.target.closest('button');
+            if (!btn) return;
+            tabs.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            renderTab(data, btn.getAttribute('data-tab'));
+          });
+        }
+      })
+      .catch(renderError);
   });
 }
 

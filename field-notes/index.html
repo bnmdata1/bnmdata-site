@@ -64,18 +64,20 @@
 </a></div>
     </div>
     <aside class="notes-side">
-      <div class="live-feed"
-           data-feed-url="https://www.databricks.com/blog/category/engineering/feed.xml"
-           data-feed-source="databricks.com"
-           data-feed-source-url="https://www.databricks.com/blog/category/engineering"
-           data-feed-limit="5"
-           data-feed-title="Fresh from Databricks Engineering">
+      <div class="live-feed" data-feed-data="../assets/data/feeds.json" data-feed-limit="5">
         <div class="live-feed-head">
           <span class="live-dot" aria-hidden="true"></span>
-          <h3>Fresh from Databricks Engineering</h3>
+          <h3>Fresh from the ecosystem</h3>
+        </div>
+        <div class="live-feed-tabs" role="tablist">
+          <button type="button" data-tab="databricks" class="active">Databricks</button>
+          <button type="button" data-tab="fabric">Fabric</button>
+          <button type="button" data-tab="azure">Azure</button>
+          <button type="button" data-tab="powerbi">Power BI</button>
+          <button type="button" data-tab="snowflake">Snowflake</button>
         </div>
         <ol class="live-feed-list"><li class="live-feed-loading">Loading latest posts…</li></ol>
-        <p class="live-feed-foot">Live from <a href="https://www.databricks.com/blog/category/engineering" target="_blank" rel="noopener">databricks.com</a>. Links open on their site.</p>
+        <p class="live-feed-foot"><span class="live-feed-source">Links open on the publisher's site.</span></p>
       </div>
     </aside>
   </div>

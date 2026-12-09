@@ -339,3 +339,9 @@ a.card:hover { border-color: var(--accent); box-shadow: 0 10px 30px rgba(10,22,4
   .notes-layout { grid-template-columns: 1fr; }
   .notes-side { position: static; }
 }
+
+/* ---------- Live feed tabs ---------- */
+.live-feed-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 14px; }
+.live-feed-tabs button { background: transparent; border: 1px solid var(--line); color: var(--ink-soft); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; font-weight: 500; font-family: inherit; transition: background .15s, border-color .15s, color .15s; }
+.live-feed-tabs button:hover:not(.active) { border-color: var(--accent); color: var(--ink); }
+.live-feed-tabs button.active { background: var(--navy); color: #fff; border-color: var(--navy); }
