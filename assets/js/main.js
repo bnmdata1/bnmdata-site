@@ -30,7 +30,25 @@ document.addEventListener('DOMContentLoaded', function () {
   initLayeredDemo();
   initSmartContactForm();
   initContactPrefill();
+  initNotesFilter();
 });
+
+// Field Notes index: filter cards by tool when a pill is clicked.
+function initNotesFilter() {
+  var filter = document.querySelector('.notes-filter');
+  if (!filter) return;
+  var cards = document.querySelectorAll('.note-card');
+  filter.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    filter.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    var tool = btn.getAttribute('data-tool');
+    cards.forEach(function (c) {
+      c.style.display = (tool === 'All' || c.getAttribute('data-tool') === tool) ? '' : 'none';
+    });
+  });
+}
 
 // Pre-fill the contact form from ?topic=... when the user arrives from the
 // "What's getting in the way today?" diagnostic on the home page.

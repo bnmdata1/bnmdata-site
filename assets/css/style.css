@@ -295,3 +295,24 @@ a.card:hover { border-color: var(--accent); box-shadow: 0 10px 30px rgba(10,22,4
 /* Nav CTA keeps button look */
 .menu > li > a.btn { background: var(--accent); color: #fff; padding: 11px 20px; font-weight: 600; }
 .menu > li > a.btn:hover { background: var(--accent-dark); color: #fff; }
+
+/* ---------- Field Notes ---------- */
+.tool-badge { display: inline-block; padding: 4px 11px; border-radius: 999px; background: rgba(46,197,211,.14); color: #0d7a85; font-size: 12px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; }
+.hero .tool-badge { background: rgba(46,197,211,.18); color: var(--cyan); }
+.notes-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+.notes-filter button { background: transparent; border: 1px solid var(--line); color: var(--ink-soft); padding: 8px 18px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 500; font-family: inherit; transition: background .15s, border-color .15s, color .15s; }
+.notes-filter button:hover:not(.active) { border-color: var(--accent); color: var(--ink); }
+.notes-filter button.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+.notes-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+.note-card { display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); color: inherit; transition: transform .2s, border-color .2s, box-shadow .2s; }
+.note-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 12px 28px rgba(10,22,40,.08); }
+.note-card h3 { font-size: 20px; margin: 4px 0 2px; }
+.note-card p { color: var(--ink-soft); font-size: 15px; margin: 0; }
+.note-date { font-size: 13px; color: var(--ink-soft); }
+.hero .note-date { color: #8fa1ba; margin-top: 10px; font-size: 14px; }
+.note-figure { margin: 28px 0; }
+.note-figure img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; box-shadow: 0 8px 24px rgba(10,22,40,.08); }
+.note-figure figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 10px; text-align: center; font-style: italic; }
+.takeaways { background: rgba(46,197,211,.07); border-left: 3px solid var(--cyan); padding: 18px 22px; border-radius: 6px; margin: 28px 0; color: var(--ink); font-size: 16px; }
+.takeaways ul { margin: 8px 0 0; }
+.takeaways strong { color: var(--navy); }
