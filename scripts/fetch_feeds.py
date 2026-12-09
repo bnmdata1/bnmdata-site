@@ -27,8 +27,8 @@ FEEDS = [
      "https://powerbi.microsoft.com/en-us/blog/feed/",
      "https://powerbi.microsoft.com/en-us/blog/"),
     ("snowflake", "Snowflake",
-     "https://www.snowflake.com/en/blog/feed/",
-     "https://www.snowflake.com/en/blog/"),
+     "https://medium.com/feed/snowflake",
+     "https://medium.com/snowflake"),
 ]
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
