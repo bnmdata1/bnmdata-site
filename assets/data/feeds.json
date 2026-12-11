@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-10T08:51:56.321707+00:00",
+  "updated": "2026-12-11T02:39:39.705916+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+          "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+          "date": "2026-12-10T16:50:00+00:00"
+        },
+        {
+          "title": "Surface and govern cloud secrets with Unity Catalog",
+          "link": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+          "date": "2026-12-10T11:44:31+00:00"
+        },
         {
           "title": "Running real-time analytics directly on Postgres storage",
           "link": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
@@ -19,16 +29,6 @@
           "title": "Fair and adaptive admission control for multi-tenant systems",
           "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
           "date": "2026-12-04T21:20:00+00:00"
-        },
-        {
-          "title": "How to read Unity Catalog Iceberg tables on GCP",
-          "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-          "date": "2026-12-04T18:10:00+00:00"
-        },
-        {
-          "title": "Build end-to-end ML workflows with Genie Code",
-          "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
-          "date": "2026-12-03T19:20:07+00:00"
         }
       ]
     },
@@ -36,6 +36,11 @@
       "label": "Microsoft Fabric",
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "Share ontologies across organizations with IQ Sharing (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
+          "date": "2026-12-10T21:04:47+00:00"
+        },
         {
           "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
@@ -55,11 +60,6 @@
           "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
           "date": "2026-12-07T22:00:00+00:00"
-        },
-        {
-          "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
-          "date": "2026-12-03T18:00:00+00:00"
         }
       ]
     },
@@ -99,6 +99,11 @@
       "site_url": "https://powerbi.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+          "date": "2026-12-10T22:00:00+00:00"
+        },
+        {
           "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
           "date": "2026-12-07T17:00:00+00:00"
@@ -117,11 +122,6 @@
           "title": "Power BI November 2026 Feature Summary",
           "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
           "date": "2026-11-23T20:38:13+00:00"
-        },
-        {
-          "title": "Power BI at Ignite: Building on the momentum",
-          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
-          "date": "2026-11-17T18:30:00+00:00"
         }
       ]
     },
@@ -129,6 +129,16 @@
       "label": "Snowflake",
       "site_url": "https://medium.com/snowflake",
       "items": [
+        {
+          "title": "Jedify Brings All Your Business Data Into Snowflake CoCo",
+          "link": "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4",
+          "date": "2026-12-10T18:01:03+00:00"
+        },
+        {
+          "title": "AI Got a Voice. It Still Can’t Predict.",
+          "link": "https://medium.com/snowflake/ai-got-a-voice-it-still-cant-predict-5a6d0dcf1976?source=rss----34b6daafc07---4",
+          "date": "2026-12-10T15:01:03+00:00"
+        },
         {
           "title": "Governed Metrics for AI Agents on Snowflake",
           "link": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
@@ -143,16 +153,6 @@
           "title": "Snowflake Cortex Search: How It Works, and How to Run It Without Overspending",
           "link": "https://medium.com/snowflake/snowflake-cortex-search-how-it-works-and-how-to-run-it-without-overspending-4d7e1c24b2c0?source=rss----34b6daafc07---4",
           "date": "2026-12-08T18:01:03+00:00"
-        },
-        {
-          "title": "Three SELECTs and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It",
-          "link": "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4",
-          "date": "2026-12-08T15:01:04+00:00"
-        },
-        {
-          "title": "Using Snowflake Semantic Views as a Semantic Layer for Power BI",
-          "link": "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4",
-          "date": "2026-12-07T17:05:30+00:00"
         }
       ]
     }
