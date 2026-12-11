@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:39:39.705916+00:00",
+  "updated": "2026-12-11T19:37:34.258953+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -68,11 +68,6 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
-          "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-          "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-          "date": "2026-12-09T18:00:00+00:00"
-        },
-        {
           "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
           "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
           "date": "2026-12-02T17:00:00+00:00"
@@ -91,6 +86,11 @@
           "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
           "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
           "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+          "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "date": "2026-11-17T18:20:00+00:00"
         }
       ]
     },
@@ -130,6 +130,16 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Faster Fetches and Cold Starts: Universal Core Driver Benchmarks",
+          "link": "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424?source=rss----34b6daafc07---4",
+          "date": "2026-12-11T18:01:03+00:00"
+        },
+        {
+          "title": "The Grant That Revokes Itself: Snowflake Temporary Role Grants Are GA",
+          "link": "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32?source=rss----34b6daafc07---4",
+          "date": "2026-12-11T15:01:06+00:00"
+        },
+        {
           "title": "Jedify Brings All Your Business Data Into Snowflake CoCo",
           "link": "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4",
           "date": "2026-12-10T18:01:03+00:00"
@@ -143,16 +153,6 @@
           "title": "Governed Metrics for AI Agents on Snowflake",
           "link": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
           "date": "2026-12-09T18:01:04+00:00"
-        },
-        {
-          "title": "One Semantic View, Three Front Doors: Trusted Conversational Analytics on Snowflake",
-          "link": "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0?source=rss----34b6daafc07---4",
-          "date": "2026-12-09T15:01:04+00:00"
-        },
-        {
-          "title": "Snowflake Cortex Search: How It Works, and How to Run It Without Overspending",
-          "link": "https://medium.com/snowflake/snowflake-cortex-search-how-it-works-and-how-to-run-it-without-overspending-4d7e1c24b2c0?source=rss----34b6daafc07---4",
-          "date": "2026-12-08T18:01:03+00:00"
         }
       ]
     }
