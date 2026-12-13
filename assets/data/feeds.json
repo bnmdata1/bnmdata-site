@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-13T02:57:07.906663+00:00",
+  "updated": "2026-12-13T17:47:16.008697+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Placer.ai goes real-time with Databricks",
+          "link": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+          "date": "2026-12-13T05:19:24+00:00"
+        },
         {
           "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
           "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
@@ -24,11 +29,6 @@
           "title": "Spark is now the best engine for batch and real-time processing",
           "link": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
           "date": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "title": "Fair and adaptive admission control for multi-tenant systems",
-          "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-          "date": "2026-12-04T21:20:00+00:00"
         }
       ]
     },
@@ -68,6 +68,11 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+          "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+          "date": "2026-12-09T18:00:00+00:00"
+        },
+        {
           "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
           "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
           "date": "2026-12-02T17:00:00+00:00"
@@ -86,11 +91,6 @@
           "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
           "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
           "date": "2026-11-17T18:35:00+00:00"
-        },
-        {
-          "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-          "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
-          "date": "2026-11-17T18:20:00+00:00"
         }
       ]
     },
