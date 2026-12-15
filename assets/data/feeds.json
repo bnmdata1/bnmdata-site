@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-14T07:57:19.812850+00:00",
+  "updated": "2026-12-15T05:11:34.845205+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "How to implement data retention policies with Auto-TTL",
+          "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+          "date": "2026-12-14T21:45:00+00:00"
+        },
+        {
+          "title": "The guide to real-time data processing tools in 2027",
+          "link": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+          "date": "2026-12-14T20:00:56+00:00"
+        },
+        {
+          "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+          "link": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+          "date": "2026-12-14T19:56:20+00:00"
+        },
         {
           "title": "Placer.ai goes real-time with Databricks",
           "link": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
@@ -14,21 +29,6 @@
           "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
           "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
           "date": "2026-12-10T16:50:00+00:00"
-        },
-        {
-          "title": "Surface and govern cloud secrets with Unity Catalog",
-          "link": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
-          "date": "2026-12-10T11:44:31+00:00"
-        },
-        {
-          "title": "Running real-time analytics directly on Postgres storage",
-          "link": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
-          "date": "2026-12-09T23:17:23+00:00"
-        },
-        {
-          "title": "Spark is now the best engine for batch and real-time processing",
-          "link": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
-          "date": "2026-12-09T00:00:00+00:00"
         }
       ]
     },
@@ -36,6 +36,21 @@
       "label": "Microsoft Fabric",
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+          "date": "2026-12-14T20:00:00+00:00"
+        },
+        {
+          "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+          "date": "2026-12-14T19:00:00+00:00"
+        },
+        {
+          "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+          "date": "2026-12-14T15:00:00+00:00"
+        },
         {
           "title": "Share ontologies across organizations with IQ Sharing (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
@@ -45,21 +60,6 @@
           "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
           "date": "2026-12-09T18:01:08+00:00"
-        },
-        {
-          "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
-          "date": "2026-12-08T18:00:00+00:00"
-        },
-        {
-          "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
-          "date": "2026-12-08T17:00:00+00:00"
-        },
-        {
-          "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
-          "date": "2026-12-07T22:00:00+00:00"
         }
       ]
     },
@@ -67,6 +67,11 @@
       "label": "Azure Blog",
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "The path from AI spend to AI value runs through your infrastructure",
+          "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+          "date": "2026-12-14T17:00:00+00:00"
+        },
         {
           "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
           "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
@@ -85,11 +90,6 @@
         {
           "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
           "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-          "date": "2026-11-17T18:35:00+00:00"
-        },
-        {
-          "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
-          "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
           "date": "2026-11-17T18:35:00+00:00"
         }
       ]
@@ -130,29 +130,29 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Snowflake Cortex Code and MCP for Data Engineering",
+          "link": "https://medium.com/snowflake/snowflake-cortex-code-and-mcp-for-data-engineering-0ab5e0e7351d?source=rss----34b6daafc07---4",
+          "date": "2026-12-14T22:01:01+00:00"
+        },
+        {
+          "title": "I Tested Snowflake Decision: Opus-Level Accuracy at Under 1 % of the Cost",
+          "link": "https://medium.com/snowflake/i-tested-snowflake-decision-opus-level-accuracy-at-under-1-of-the-cost-a9931c36da4d?source=rss----34b6daafc07---4",
+          "date": "2026-12-14T20:01:02+00:00"
+        },
+        {
+          "title": "AI-Ready Data Starts with Metadata: Automating dbt Documentation with Snowflake Cortex AI",
+          "link": "https://medium.com/snowflake/ai-ready-data-starts-with-metadata-automating-dbt-documentation-with-snowflake-cortex-ai-b1eebd0b95a4?source=rss----34b6daafc07---4",
+          "date": "2026-12-14T17:53:29+00:00"
+        },
+        {
+          "title": "One Agent to Route Them All: How I Built a Multi-Domain Orchestrator Agent on Snowflake Cortex",
+          "link": "https://medium.com/snowflake/one-agent-to-route-them-all-how-i-built-a-multi-domain-orchestrator-agent-on-snowflake-cortex-d82ccc8fa878?source=rss----34b6daafc07---4",
+          "date": "2026-12-14T16:51:35+00:00"
+        },
+        {
           "title": "Faster Fetches and Cold Starts: Universal Core Driver Benchmarks",
           "link": "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424?source=rss----34b6daafc07---4",
           "date": "2026-12-11T18:01:03+00:00"
-        },
-        {
-          "title": "The Grant That Revokes Itself: Snowflake Temporary Role Grants Are GA",
-          "link": "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32?source=rss----34b6daafc07---4",
-          "date": "2026-12-11T15:01:06+00:00"
-        },
-        {
-          "title": "Jedify Brings All Your Business Data Into Snowflake CoCo",
-          "link": "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4",
-          "date": "2026-12-10T18:01:03+00:00"
-        },
-        {
-          "title": "AI Got a Voice. It Still Can’t Predict.",
-          "link": "https://medium.com/snowflake/ai-got-a-voice-it-still-cant-predict-5a6d0dcf1976?source=rss----34b6daafc07---4",
-          "date": "2026-12-10T15:01:03+00:00"
-        },
-        {
-          "title": "Governed Metrics for AI Agents on Snowflake",
-          "link": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
-          "date": "2026-12-09T18:01:04+00:00"
         }
       ]
     }
