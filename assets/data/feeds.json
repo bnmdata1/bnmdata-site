@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:29:21.675310+00:00",
+  "updated": "2026-12-16T22:13:25.141156+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -37,6 +37,21 @@
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Why semantic model AI readiness comes first in conversational analytics",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+          "date": "2026-12-16T22:00:00+00:00"
+        },
+        {
+          "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
+          "date": "2026-12-16T18:00:00+00:00"
+        },
+        {
+          "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
+          "date": "2026-12-16T17:00:00+00:00"
+        },
+        {
           "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
           "date": "2026-12-15T20:00:00+00:00"
@@ -45,21 +60,6 @@
           "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
           "date": "2026-12-15T19:52:49+00:00"
-        },
-        {
-          "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
-          "date": "2026-12-15T18:00:00+00:00"
-        },
-        {
-          "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
-          "date": "2026-12-15T17:00:00+00:00"
-        },
-        {
-          "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
-          "date": "2026-12-14T20:00:00+00:00"
         }
       ]
     },
@@ -67,6 +67,11 @@
       "label": "Azure Blog",
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "date": "2026-12-16T21:00:00+00:00"
+        },
         {
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
@@ -86,11 +91,6 @@
           "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
           "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
           "date": "2026-11-17T18:35:00+00:00"
-        },
-        {
-          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-          "date": "2026-11-17T18:35:00+00:00"
         }
       ]
     },
@@ -98,6 +98,11 @@
       "label": "Power BI",
       "site_url": "https://powerbi.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "Power Query Corner: Understand how your Power Query query runs",
+          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+          "date": "2026-12-16T19:00:00+00:00"
+        },
         {
           "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
@@ -117,11 +122,6 @@
           "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
           "date": "2026-12-07T17:00:00+00:00"
-        },
-        {
-          "title": "Paginated reports in Power BI support outbound access protection (Preview)",
-          "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Paginated-reports-in-Power-BI-support-outbound-access-protection/ba-p/5435045",
-          "date": "2026-11-24T18:00:00+00:00"
         }
       ]
     },
@@ -129,6 +129,21 @@
       "label": "Snowflake",
       "site_url": "https://medium.com/snowflake",
       "items": [
+        {
+          "title": "Native Reporting in Snowflake: Six Options",
+          "link": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
+          "date": "2026-12-16T20:01:01+00:00"
+        },
+        {
+          "title": "Snowflake HTTP Rules: The Hidden Risk of CREATE OR REPLACE",
+          "link": "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4",
+          "date": "2026-12-16T16:52:58+00:00"
+        },
+        {
+          "title": "Sequential Analytics Comes to Snowflake: Finding Patterns in Data",
+          "link": "https://medium.com/snowflake/sequential-analytics-comes-to-snowflake-finding-patterns-in-data-5af5c6576a96?source=rss----34b6daafc07---4",
+          "date": "2026-12-16T16:42:52+00:00"
+        },
         {
           "title": "❄️Diving deep into the Snowflake Semantic view’s verified queries❄️",
           "link": "https://medium.com/snowflake/%EF%B8%8Fdiving-deep-into-the-snowflake-semantic-views-verified-queries-%EF%B8%8F-3376d9ec0c84?source=rss----34b6daafc07---4",
@@ -138,21 +153,6 @@
           "title": "Do You Still Need dbt Snapshots for SCD Type 2? An Honest Answer for Snowflake Teams",
           "link": "https://medium.com/snowflake/do-you-still-need-dbt-snapshots-for-scd-type-2-an-honest-answer-for-snowflake-teams-7e5bdb41a317?source=rss----34b6daafc07---4",
           "date": "2026-12-15T20:01:01+00:00"
-        },
-        {
-          "title": "Unlocking Hidden Fraud Signals:\nHow Snowflake Cortex and Chalk AI\nJoin Warehouse Data to Payments…",
-          "link": "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281?source=rss----34b6daafc07---4",
-          "date": "2026-12-15T15:01:05+00:00"
-        },
-        {
-          "title": "Snowflake Cortex Code and MCP for Data Engineering",
-          "link": "https://medium.com/snowflake/snowflake-cortex-code-and-mcp-for-data-engineering-0ab5e0e7351d?source=rss----34b6daafc07---4",
-          "date": "2026-12-14T22:01:01+00:00"
-        },
-        {
-          "title": "I Tested Snowflake Decision: Opus-Level Accuracy at Under 1 % of the Cost",
-          "link": "https://medium.com/snowflake/i-tested-snowflake-decision-opus-level-accuracy-at-under-1-of-the-cost-a9931c36da4d?source=rss----34b6daafc07---4",
-          "date": "2026-12-14T20:01:02+00:00"
         }
       ]
     }
