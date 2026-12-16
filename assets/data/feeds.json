@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-16T01:16:00.349301+00:00",
+  "updated": "2026-12-16T13:29:21.675310+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Building Databricks’ cross-cloud billing and rating engine",
+          "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+          "date": "2026-12-16T04:00:00+00:00"
+        },
         {
           "title": "How to implement data retention policies with Auto-TTL",
           "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
@@ -24,11 +29,6 @@
           "title": "Placer.ai goes real-time with Databricks",
           "link": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
           "date": "2026-12-13T05:19:24+00:00"
-        },
-        {
-          "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
-          "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
-          "date": "2026-12-10T16:50:00+00:00"
         }
       ]
     },
