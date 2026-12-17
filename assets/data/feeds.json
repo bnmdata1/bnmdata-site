@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-16T22:13:25.141156+00:00",
+  "updated": "2026-12-17T02:30:58.505921+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+          "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+          "date": "2026-12-16T22:28:20+00:00"
+        },
         {
           "title": "Building Databricks’ cross-cloud billing and rating engine",
           "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
@@ -24,11 +29,6 @@
           "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
           "link": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
           "date": "2026-12-14T19:56:20+00:00"
-        },
-        {
-          "title": "Placer.ai goes real-time with Databricks",
-          "link": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-          "date": "2026-12-13T05:19:24+00:00"
         }
       ]
     },
@@ -68,11 +68,6 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
-          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-          "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-          "date": "2026-12-16T21:00:00+00:00"
-        },
-        {
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
           "date": "2026-12-14T17:00:00+00:00"
@@ -90,6 +85,11 @@
         {
           "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
           "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+          "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
           "date": "2026-11-17T18:35:00+00:00"
         }
       ]
