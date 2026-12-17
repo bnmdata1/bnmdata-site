@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-17T16:37:00.778381+00:00",
+  "updated": "2026-12-17T21:15:00.545215+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+          "link": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+          "date": "2026-12-17T20:00:00+00:00"
+        },
+        {
+          "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+          "link": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+          "date": "2026-12-17T18:30:00+00:00"
+        },
         {
           "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
           "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
@@ -19,16 +29,6 @@
           "title": "How to implement data retention policies with Auto-TTL",
           "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
           "date": "2026-12-14T21:45:00+00:00"
-        },
-        {
-          "title": "The guide to real-time data processing tools in 2027",
-          "link": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
-          "date": "2026-12-14T20:00:56+00:00"
-        },
-        {
-          "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
-          "link": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
-          "date": "2026-12-14T19:56:20+00:00"
         }
       ]
     },
@@ -36,6 +36,21 @@
       "label": "Microsoft Fabric",
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
+          "date": "2026-12-17T19:00:00+00:00"
+        },
+        {
+          "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
+          "date": "2026-12-17T18:00:00+00:00"
+        },
+        {
+          "title": "Plan your Fabric governance architecture with policies (Preview)",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+          "date": "2026-12-17T17:00:00+00:00"
+        },
         {
           "title": "Why semantic model AI readiness comes first in conversational analytics",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
@@ -45,21 +60,6 @@
           "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
           "date": "2026-12-16T18:00:00+00:00"
-        },
-        {
-          "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
-          "date": "2026-12-16T17:00:00+00:00"
-        },
-        {
-          "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
-          "date": "2026-12-15T20:00:00+00:00"
-        },
-        {
-          "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
-          "date": "2026-12-15T19:52:49+00:00"
         }
       ]
     },
