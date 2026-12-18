@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:56:29.390314+00:00",
+  "updated": "2026-12-18T22:49:09.852219+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -68,6 +68,11 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "date": "2026-12-16T21:00:00+00:00"
+        },
+        {
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
           "date": "2026-12-14T17:00:00+00:00"
@@ -85,11 +90,6 @@
         {
           "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
           "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
-          "date": "2026-11-17T18:35:00+00:00"
-        },
-        {
-          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
           "date": "2026-11-17T18:35:00+00:00"
         }
       ]
