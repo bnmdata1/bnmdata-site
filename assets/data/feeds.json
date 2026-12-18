@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-17T21:15:00.545215+00:00",
+  "updated": "2026-12-18T00:47:31.416931+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+          "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+          "date": "2026-12-17T22:04:44+00:00"
+        },
         {
           "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
           "link": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
@@ -24,11 +29,6 @@
           "title": "Building Databricks’ cross-cloud billing and rating engine",
           "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
           "date": "2026-12-16T04:00:00+00:00"
-        },
-        {
-          "title": "How to implement data retention policies with Auto-TTL",
-          "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-          "date": "2026-12-14T21:45:00+00:00"
         }
       ]
     },
@@ -68,6 +68,16 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+          "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+          "date": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "date": "2026-12-16T21:00:00+00:00"
+        },
+        {
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
           "date": "2026-12-14T17:00:00+00:00"
@@ -81,16 +91,6 @@
           "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
           "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
           "date": "2026-12-02T17:00:00+00:00"
-        },
-        {
-          "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
-          "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
-          "date": "2026-11-17T18:35:00+00:00"
-        },
-        {
-          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-          "date": "2026-11-17T18:35:00+00:00"
         }
       ]
     },
