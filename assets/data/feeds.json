@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-18T13:54:33.106190+00:00",
+  "updated": "2026-12-18T18:56:29.390314+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Using Lakebase to make Lakebase more reliable",
+          "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+          "date": "2026-12-18T14:21:30+00:00"
+        },
         {
           "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
           "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
@@ -24,11 +29,6 @@
           "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
           "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
           "date": "2026-12-16T22:28:20+00:00"
-        },
-        {
-          "title": "Building Databricks’ cross-cloud billing and rating engine",
-          "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
-          "date": "2026-12-16T04:00:00+00:00"
         }
       ]
     },
@@ -36,6 +36,11 @@
       "label": "Microsoft Fabric",
       "site_url": "https://blog.fabric.microsoft.com/en-us/blog/",
       "items": [
+        {
+          "title": "On-premises data gateway December 2026 release",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+          "date": "2026-12-18T15:00:00+00:00"
+        },
         {
           "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
@@ -55,11 +60,6 @@
           "title": "Why semantic model AI readiness comes first in conversational analytics",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
           "date": "2026-12-16T22:00:00+00:00"
-        },
-        {
-          "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
-          "date": "2026-12-16T18:00:00+00:00"
         }
       ]
     },
@@ -67,16 +67,6 @@
       "label": "Azure Blog",
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
-        {
-          "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-          "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-          "date": "2026-12-17T17:00:00+00:00"
-        },
-        {
-          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-          "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-          "date": "2026-12-16T21:00:00+00:00"
-        },
         {
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
@@ -91,6 +81,16 @@
           "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
           "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
           "date": "2026-12-02T17:00:00+00:00"
+        },
+        {
+          "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+          "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+          "date": "2026-11-17T18:35:00+00:00"
+        },
+        {
+          "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+          "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+          "date": "2026-11-17T18:35:00+00:00"
         }
       ]
     },
@@ -130,6 +130,11 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
+          "link": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
+          "date": "2026-12-18T16:50:51+00:00"
+        },
+        {
           "title": "Native Reporting in Snowflake: Six Options",
           "link": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
           "date": "2026-12-16T20:01:01+00:00"
@@ -148,11 +153,6 @@
           "title": "❄️Diving deep into the Snowflake Semantic view’s verified queries❄️",
           "link": "https://medium.com/snowflake/%EF%B8%8Fdiving-deep-into-the-snowflake-semantic-views-verified-queries-%EF%B8%8F-3376d9ec0c84?source=rss----34b6daafc07---4",
           "date": "2026-12-15T22:01:02+00:00"
-        },
-        {
-          "title": "Do You Still Need dbt Snapshots for SCD Type 2? An Honest Answer for Snowflake Teams",
-          "link": "https://medium.com/snowflake/do-you-still-need-dbt-snapshots-for-scd-type-2-an-honest-answer-for-snowflake-teams-7e5bdb41a317?source=rss----34b6daafc07---4",
-          "date": "2026-12-15T20:01:01+00:00"
         }
       ]
     }
