@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:13:43.931976+00:00",
+  "updated": "2026-12-19T08:02:35.461746+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -68,6 +68,11 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "Strengthening security through modernization",
+          "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+          "date": "2026-12-18T17:00:25+00:00"
+        },
+        {
           "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
           "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
           "date": "2026-12-17T17:00:00+00:00"
@@ -86,11 +91,6 @@
           "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
           "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
           "date": "2026-12-09T18:00:00+00:00"
-        },
-        {
-          "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-          "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-          "date": "2026-12-02T17:00:00+00:00"
         }
       ]
     },
