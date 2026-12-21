@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-21T08:56:50.463845+00:00",
+  "updated": "2026-12-21T18:59:06.868931+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Production ML for the agentic era: 2026 in review",
+          "link": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+          "date": "2026-12-21T16:45:00+00:00"
+        },
         {
           "title": "Using Lakebase to make Lakebase more reliable",
           "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
@@ -24,11 +29,6 @@
           "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
           "link": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
           "date": "2026-12-17T18:30:00+00:00"
-        },
-        {
-          "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
-          "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-          "date": "2026-12-16T22:28:20+00:00"
         }
       ]
     },
@@ -130,6 +130,11 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the…",
+          "link": "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4",
+          "date": "2026-12-21T17:36:02+00:00"
+        },
+        {
           "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
           "link": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
           "date": "2026-12-18T16:50:51+00:00"
@@ -148,11 +153,6 @@
           "title": "Sequential Analytics Comes to Snowflake: Finding Patterns in Data",
           "link": "https://medium.com/snowflake/sequential-analytics-comes-to-snowflake-finding-patterns-in-data-5af5c6576a96?source=rss----34b6daafc07---4",
           "date": "2026-12-16T16:42:52+00:00"
-        },
-        {
-          "title": "❄️Diving deep into the Snowflake Semantic view’s verified queries❄️",
-          "link": "https://medium.com/snowflake/%EF%B8%8Fdiving-deep-into-the-snowflake-semantic-views-verified-queries-%EF%B8%8F-3376d9ec0c84?source=rss----34b6daafc07---4",
-          "date": "2026-12-15T22:01:02+00:00"
         }
       ]
     }
