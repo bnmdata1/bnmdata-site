@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:47:59.551148+00:00",
+  "updated": "2026-12-22T21:59:02.717610+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -26,9 +26,9 @@
           "date": "2026-12-17T20:00:00+00:00"
         },
         {
-          "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
-          "link": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
-          "date": "2026-12-17T18:30:00+00:00"
+          "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+          "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+          "date": "2026-12-16T22:28:20+00:00"
         }
       ]
     },
@@ -130,6 +130,16 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 2",
+          "link": "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-2-1e2f7aa3849d?source=rss----34b6daafc07---4",
+          "date": "2026-12-22T16:45:44+00:00"
+        },
+        {
+          "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 1",
+          "link": "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-1-97be0627b98b?source=rss----34b6daafc07---4",
+          "date": "2026-12-22T16:42:28+00:00"
+        },
+        {
           "title": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the…",
           "link": "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4",
           "date": "2026-12-21T17:36:02+00:00"
@@ -143,16 +153,6 @@
           "title": "Native Reporting in Snowflake: Six Options",
           "link": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
           "date": "2026-12-16T20:01:01+00:00"
-        },
-        {
-          "title": "Snowflake HTTP Rules: The Hidden Risk of CREATE OR REPLACE",
-          "link": "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4",
-          "date": "2026-12-16T16:52:58+00:00"
-        },
-        {
-          "title": "Sequential Analytics Comes to Snowflake: Finding Patterns in Data",
-          "link": "https://medium.com/snowflake/sequential-analytics-comes-to-snowflake-finding-patterns-in-data-5af5c6576a96?source=rss----34b6daafc07---4",
-          "date": "2026-12-16T16:42:52+00:00"
         }
       ]
     }
