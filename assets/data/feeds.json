@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:03:29.299644+00:00",
+  "updated": "2026-12-23T17:19:39.439900+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -130,6 +130,11 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Salesforce Snowflake Integration: Sync Data Both Ways",
+          "link": "https://medium.com/snowflake/salesforce-snowflake-integration-sync-data-both-ways-57f2b5e41347?source=rss----34b6daafc07---4",
+          "date": "2026-12-23T15:01:05+00:00"
+        },
+        {
           "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 2",
           "link": "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-2-1e2f7aa3849d?source=rss----34b6daafc07---4",
           "date": "2026-12-22T16:45:44+00:00"
@@ -148,11 +153,6 @@
           "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
           "link": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
           "date": "2026-12-18T16:50:51+00:00"
-        },
-        {
-          "title": "Native Reporting in Snowflake: Six Options",
-          "link": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
-          "date": "2026-12-16T20:01:01+00:00"
         }
       ]
     }
