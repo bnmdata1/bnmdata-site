@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:59:02.717610+00:00",
+  "updated": "2026-12-23T02:22:52.003538+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -68,6 +68,11 @@
       "site_url": "https://azure.microsoft.com/en-us/blog/",
       "items": [
         {
+          "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+          "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+          "date": "2026-12-21T14:00:00+00:00"
+        },
+        {
           "title": "Strengthening security through modernization",
           "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
           "date": "2026-12-18T17:00:25+00:00"
@@ -86,11 +91,6 @@
           "title": "The path from AI spend to AI value runs through your infrastructure",
           "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
           "date": "2026-12-14T17:00:00+00:00"
-        },
-        {
-          "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-          "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-          "date": "2026-12-09T18:00:00+00:00"
         }
       ]
     },
