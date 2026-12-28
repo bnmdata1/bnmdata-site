@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:08:31.529801+00:00",
+  "updated": "2026-12-28T19:03:08.190554+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -54,7 +54,7 @@
         {
           "title": "Plan your Fabric governance architecture with policies (Preview)",
           "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
-          "date": "2026-12-17T17:00:00+00:00"
+          "date": "2026-12-28T14:36:33+00:00"
         },
         {
           "title": "Why semantic model AI readiness comes first in conversational analytics",
