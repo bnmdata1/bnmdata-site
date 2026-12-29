@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:03:08.190554+00:00",
+  "updated": "2026-12-29T02:25:12.009914+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
@@ -130,6 +130,11 @@
       "site_url": "https://medium.com/snowflake",
       "items": [
         {
+          "title": "Fresher data, less pipeline code: Snowflake Dynamic Tables in 2026",
+          "link": "https://medium.com/snowflake/fresher-data-less-pipeline-code-snowflake-dynamic-tables-in-2026-45244fd815f6?source=rss----34b6daafc07---4",
+          "date": "2026-12-28T19:16:18+00:00"
+        },
+        {
           "title": "Salesforce Snowflake Integration: Sync Data Both Ways",
           "link": "https://medium.com/snowflake/salesforce-snowflake-integration-sync-data-both-ways-57f2b5e41347?source=rss----34b6daafc07---4",
           "date": "2026-12-23T15:01:05+00:00"
@@ -148,11 +153,6 @@
           "title": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the…",
           "link": "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4",
           "date": "2026-12-21T17:36:02+00:00"
-        },
-        {
-          "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
-          "link": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
-          "date": "2026-12-18T16:50:51+00:00"
         }
       ]
     }
