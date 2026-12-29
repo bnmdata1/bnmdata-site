@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-29T11:00:08.889248+00:00",
+  "updated": "2026-12-29T18:51:12.108143+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "How a global trading firm runs real-time dashboards on 100x more data",
+          "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+          "date": "2026-12-29T14:33:44+00:00"
+        },
+        {
+          "title": "Deconstructing Lakebase",
+          "link": "https://www.databricks.com/blog/deconstructing-lakebase",
+          "date": "2026-12-28T23:23:59+00:00"
+        },
         {
           "title": "Production ML for the agentic era: 2026 in review",
           "link": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
@@ -19,16 +29,6 @@
           "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
           "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
           "date": "2026-12-17T22:04:44+00:00"
-        },
-        {
-          "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
-          "link": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-          "date": "2026-12-17T20:00:00+00:00"
-        },
-        {
-          "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
-          "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-          "date": "2026-12-16T22:28:20+00:00"
         }
       ]
     },
