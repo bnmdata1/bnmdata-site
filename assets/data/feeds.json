@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-29T18:51:12.108143+00:00",
+  "updated": "2026-12-30T00:39:46.175004+00:00",
   "feeds": {
     "databricks": {
       "label": "Databricks Engineering",
       "site_url": "https://www.databricks.com/blog/category/engineering",
       "items": [
+        {
+          "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+          "link": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+          "date": "2026-12-29T20:22:38+00:00"
+        },
         {
           "title": "How a global trading firm runs real-time dashboards on 100x more data",
           "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
@@ -24,11 +29,6 @@
           "title": "Using Lakebase to make Lakebase more reliable",
           "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
           "date": "2026-12-18T14:21:30+00:00"
-        },
-        {
-          "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
-          "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-          "date": "2026-12-17T22:04:44+00:00"
         }
       ]
     },
